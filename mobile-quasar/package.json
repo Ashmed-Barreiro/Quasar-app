@@ -1,0 +1,28 @@
+{
+  "name": "mobile-quasar-tasks",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "quasar dev",
+    "build": "quasar build",
+    "dev:android": "quasar dev -m capacitor -T android",
+    "build:android": "quasar build -m capacitor -T android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.2.0",
+    "axios": "latest",
+    "pinia": "latest",
+    "quasar": "latest",
+    "vue": "latest",
+    "vue-router": "latest"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^8.2.0",
+    "@capacitor/cli": "latest",
+    "@quasar/app-vite": "latest",
+    "@quasar/extras": "latest",
+    "autoprefixer": "latest",
+    "postcss": "latest"
+  }
+}
